@@ -2,7 +2,7 @@
 
 ## Ambiente
 
-- PHP 8 com servidor embutido, MySQL 8+ com o `database/database.sql` recém-importado.
+- XAMPP: Apache, PHP 8.2 e MariaDB 10.4, com o `database/database.sql` recém-importado.
 - Login `admin@pcc.com`.
 - Os testes foram executados em sequência no navegador (Chromium). Cada passo conferiu a mensagem esperada na tela antes de tirar o print.
 - Os dados de teste são fictícios: o atleta "Rafael Mendes 'Trovão'" e o evento "PCC Fúria no Sul: Curitiba".
