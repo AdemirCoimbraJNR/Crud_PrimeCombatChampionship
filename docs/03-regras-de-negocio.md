@@ -49,7 +49,7 @@ CONSTRAINT ck_atleta_nocautes CHECK (nocautes IS NULL OR nocautes <= vitorias)
 
 ```
 mysql> INSERT INTO atletas (..., vitorias, nocautes) VALUES (..., 2, 5);
-ERROR 3819 (HY000): Check constraint 'ck_atleta_nocautes' is violated.
+ERROR 4025 (23000): CONSTRAINT `ck_atleta_nocautes` failed for `prime_combat_championship`.`atletas`
 ```
 
 ## RN3. Número de edição do evento é único

@@ -99,14 +99,14 @@
 
 ## Integridade no próprio banco
 
-Para provar que o banco segura sozinho o que escapar do PHP, os comandos abaixo foram executados direto no MySQL, sem passar pelo sistema:
+Para provar que o banco segura sozinho o que escapar do PHP, os comandos abaixo foram executados direto no MariaDB do XAMPP, sem passar pelo sistema. No MySQL 8, o erro do CHECK é o 3819 em vez do 4025, mas o efeito é o mesmo.
 
 ```
 mysql> INSERT INTO atletas (..., vitorias, nocautes) VALUES (..., 2, 5);
-ERROR 3819 (HY000): Check constraint 'ck_atleta_nocautes' is violated.
+ERROR 4025 (23000): CONSTRAINT `ck_atleta_nocautes` failed for `prime_combat_championship`.`atletas`
 
 mysql> INSERT INTO lutas (evento_id, atleta1_id, atleta2_id, categoria_id) VALUES (1, 1, 1, 6);
-ERROR 3819 (HY000): Check constraint 'ck_luta_atletas_diferentes' is violated.
+ERROR 4025 (23000): CONSTRAINT `ck_luta_atletas_diferentes` failed for `prime_combat_championship`.`lutas`
 
 mysql> INSERT INTO atletas (..., categoria_id) VALUES (..., 99);
 ERROR 1452 (23000): Cannot add or update a child row: a foreign key constraint fails (... `fk_atleta_categoria` ...)
