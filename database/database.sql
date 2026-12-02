@@ -195,6 +195,27 @@ INSERT INTO atletas
 ('Max Holloway',            'Blessed',               'Estados Unidos',  '1991-12-04', 180, 70.30, 4, 'MMA',       28,  9, 0, NULL, 'ativo'),
 ('Charles Oliveira',        'Do Bronx',              'Brasil',          '1989-10-17', 178, 70.30, 4, 'Jiu-Jitsu', 37, 11, 0, NULL, 'ativo');
 
+-- Fotos dos atletas: arquivos em assets/images/atletas/, licenças livres
+-- (Wikimedia Commons). Autores e licenças em docs/creditos-fotos.md.
+-- Jamahal Hill fica sem foto: não há foto dele com licença livre.
+UPDATE atletas SET foto = CASE nome_completo
+  WHEN 'Anderson Silva' THEN 'pcc-anderson-silva.jpg'
+  WHEN 'Vitor Belfort' THEN 'pcc-vitor-belfort.jpg'
+  WHEN 'Jon Jones' THEN 'pcc-jon-jones.jpg'
+  WHEN 'Ryan Bader' THEN 'pcc-ryan-bader.jpg'
+  WHEN 'Khabib Nurmagomedov' THEN 'pcc-khabib-nurmagomedov.jpg'
+  WHEN 'Conor McGregor' THEN 'pcc-conor-mcgregor.jpg'
+  WHEN 'Alex Pereira' THEN 'pcc-alex-pereira.jpg'
+  WHEN 'Israel Adesanya' THEN 'pcc-israel-adesanya.jpg'
+  WHEN 'Ciryl Gane' THEN 'pcc-ciryl-gane.jpg'
+  WHEN 'Justin Gaethje' THEN 'pcc-justin-gaethje.jpg'
+  WHEN 'Ilia Topuria' THEN 'pcc-ilia-topuria.jpg'
+  WHEN 'Sean O''Malley' THEN 'pcc-sean-omalley.jpg'
+  WHEN 'Aiemann Zahabi' THEN 'pcc-aiemann-zahabi.jpg'
+  WHEN 'Max Holloway' THEN 'pcc-max-holloway.jpg'
+  WHEN 'Charles Oliveira' THEN 'pcc-charles-oliveira.jpg'
+  ELSE NULL END;
+
 -- ---------------------------------------------------------------------
 -- Eventos (ids 1 a 7), em ordem cronológica.
 -- Nomes PCC; datas, locais e cards seguem os eventos reais de referência.

@@ -1,3 +1,4 @@
 .DS_Store
 /assets/images/atletas/*
 !/assets/images/atletas/.gitkeep
+!/assets/images/atletas/pcc-*.jpg
