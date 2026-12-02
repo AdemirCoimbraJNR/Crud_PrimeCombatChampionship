@@ -62,9 +62,6 @@ A documentação técnica da Parte 2 está em [`docs/`](docs/README.md):
 - Upload de foto conferindo o tipo real do arquivo, limite de 2 MB e nome aleatório.
 - Erros de banco vão para o log do servidor, nunca para a tela.
 
-## Equipe
+## Autor
 
-| Integrante | GitHub |
-|---|---|
-| [nome] | [@AdemirCoimbraJNR](https://github.com/AdemirCoimbraJNR) |
-| [nome] | [@PeSzpak](https://github.com/PeSzpak) |
+Desenvolvido por **Ademir Junior** ([@AdemirCoimbraJNR](https://github.com/AdemirCoimbraJNR)).
