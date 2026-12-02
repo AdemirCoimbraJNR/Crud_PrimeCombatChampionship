@@ -9,7 +9,7 @@ A equipe da PCC entra com e-mail e senha e mantém:
 - **Atletas**: cartel, categoria de peso, modalidade, situação e foto.
 - **Eventos**: edição, data, local e status, com a contagem de lutas de cada card.
 
-As duas listagens têm pesquisa com `LIKE`, filtros, ordenação e paginação. Os lutadores e resultados do banco de exemplo são reais (ESPN, UFC.com e Wikipedia). A organização e os nomes dos eventos são fictícios, e o cinturão "BMF" do UFC virou o **CBB** (Cabra Bom de Briga).
+As duas listagens têm pesquisa com `LIKE`, filtros, ordenação e paginação. Os lutadores e resultados do banco de exemplo são reais (ESPN, UFC.com e Wikipedia). A organização e os nomes dos eventos são fictícios, e o cinturão "BMF" do UFC virou o **CBB** (Cabra Bom de Briga). As fotos dos atletas têm licença livre (Wikimedia Commons), com os créditos em [docs/creditos-fotos.md](docs/creditos-fotos.md).
 
 ## Como executar (XAMPP)
 
