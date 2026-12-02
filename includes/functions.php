@@ -346,6 +346,10 @@ function enviar_foto(?array $arquivo): array
 /** Apaga uma foto da pasta (ao excluir o atleta ou trocar a foto). */
 function apagar_foto(?string $nome): void
 {
+    // Fotos "pcc-*" vêm com o banco de exemplo: reimportar o SQL precisa delas
+    if ($nome && str_starts_with(basename($nome), 'pcc-')) {
+        return;
+    }
     // basename() impede caminhos como "../../arquivo"
     if ($nome && is_file(PASTA_FOTOS . basename($nome))) {
         unlink(PASTA_FOTOS . basename($nome));
